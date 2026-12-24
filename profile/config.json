@@ -1,0 +1,162 @@
+{
+  "username": "utkarshverma-ai",
+  "displayName": "Utkarsh Verma",
+  "name": "UTKARSH",
+  "role": "Full-stack developer",
+  "location": "India",
+  "about": [
+    [
+      "work",
+      "I build dashboards and interfaces as a frontend intern."
+    ],
+    [
+      "build",
+      "I use React and TypeScript for real-time collaboration."
+    ],
+    [
+      "learn",
+      "I’m studying backend design and AWS in my final year of CSE."
+    ],
+    [
+      "open",
+      "I’m open to frontend and full-stack engineering roles."
+    ]
+  ],
+  "stack": [
+    [
+      "React",
+      "React"
+    ],
+    [
+      "Next.js",
+      "Nextdotjs"
+    ],
+    [
+      "TypeScript",
+      "Typescript"
+    ],
+    [
+      "JavaScript",
+      "Javascript"
+    ],
+    [
+      "Node.js",
+      "Nodedotjs"
+    ],
+    [
+      "Express",
+      "Express"
+    ],
+    [
+      "Tailwind",
+      "Tailwindcss"
+    ],
+    [
+      "Vite",
+      "Vite"
+    ],
+    [
+      "PostgreSQL",
+      "Postgresql"
+    ],
+    [
+      "Supabase",
+      "Supabase"
+    ],
+    [
+      "MongoDB",
+      "Mongodb"
+    ],
+    [
+      "Socket.IO",
+      "Socketdotio"
+    ],
+    [
+      "Java",
+      "Openjdk"
+    ],
+    [
+      "Git",
+      "Git"
+    ],
+    [
+      "Figma",
+      "Figma"
+    ],
+    [
+      "Vercel",
+      "Vercel"
+    ]
+  ],
+  "projects": [
+    {
+      "name": "CanvasSync",
+      "repo": "CanvasSync_collaborative-whiteboard-mern",
+      "description": "Draw on a shared whiteboard in real time and undo your own strokes.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Socket.IO"
+      ],
+      "demo": "https://canvasync-livid.vercel.app/",
+      "art": "canvas"
+    },
+    {
+      "name": "ZenTask",
+      "repo": "ZenTask_Manager",
+      "description": "Assign tasks, submit work and review it with role-based access.",
+      "tags": [
+        "TypeScript",
+        "Supabase",
+        "PostgreSQL"
+      ],
+      "demo": "https://zen-task-manager.vercel.app/",
+      "art": "tasks"
+    },
+    {
+      "name": "Portfolio",
+      "repo": "Utkarsh_Portfolio",
+      "description": "Explore my projects through 3D scenes and scroll-driven animation.",
+      "tags": [
+        "React",
+        "Three.js",
+        "GSAP"
+      ],
+      "demo": "https://utkarshportfolio-three.vercel.app/",
+      "art": "cube"
+    },
+    {
+      "name": "AI ChatBot",
+      "repo": "AI_ChatBot",
+      "description": "Chat with Gemini through an Express backend that limits request rates.",
+      "tags": [
+        "React",
+        "Express",
+        "Gemini"
+      ],
+      "art": "chat"
+    }
+  ],
+  "links": [
+    [
+      "Portfolio",
+      "Vercel",
+      "https://utkarshportfolio-three.vercel.app/"
+    ],
+    [
+      "LinkedIn",
+      "in",
+      "https://www.linkedin.com/in/utkarsh-verma-ooo1"
+    ],
+    [
+      "Email",
+      "mail",
+      "mailto:codexutkarsh@gmail.com"
+    ],
+    [
+      "X",
+      "X",
+      "https://x.com/utkrshvrmx"
+    ]
+  ]
+}

@@ -1,117 +1,21 @@
-<p align="center">
-  <img src="./assets/hero.svg" alt="Utkarsh Verma — Full-Stack Developer" width="100%" />
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><img width="100%" alt="Utkarsh Verma — Full-stack developer · India" src="./profile/cards/header-light.svg"></picture></p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=0F5C5E&center=true&vCenter=true&width=720&lines=Building+polished+web+products;Clean+UI+%E2%80%A2+Real-time+systems+%E2%80%A2+Thoughtful+engineering;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js" alt="Typing animation" />
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img width="100%" alt="I build dashboards and interfaces as a frontend intern. I use React and TypeScript for real-time collaboration. I’m studying backend design and AWS in my final year of CSE. I’m open to frontend and full-stack engineering roles." src="./profile/cards/about-light.svg"></picture></p>
 
-<p align="center">
-  <a href="https://github.com/utkarshverma-ai"><img src="https://img.shields.io/badge/GitHub-0F5C5E?style=for-the-badge&logo=github&logoColor=F8F5EF" alt="GitHub" /></a>
-  <a href="https://utkarshportfolio-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-315F5D?style=for-the-badge&logo=vercel&logoColor=F8F5EF" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/utkarsh-verma-ooo1"><img src="https://img.shields.io/badge/LinkedIn-52706C?style=for-the-badge&logo=linkedin&logoColor=F8F5EF" alt="LinkedIn" /></a>
-  <a href="mailto:codexutkarsh@gmail.com"><img src="https://img.shields.io/badge/Email-C76B4F?style=for-the-badge&logo=gmail&logoColor=F8F5EF" alt="Email" /></a>
-  <a href="https://x.com/utkrshvrmx"><img src="https://img.shields.io/badge/X-A95C45?style=for-the-badge&logo=x&logoColor=F8F5EF" alt="X" /></a>
-</p>
+<h2>Selected projects</h2>
 
-<p align="center">
-  <strong>Building polished web products with clean UI, real-time systems, and strong engineering fundamentals.</strong>
-</p>
+<p align="center"><a href="https://github.com/utkarshverma-ai/CanvasSync_collaborative-whiteboard-mern"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-0-dark.svg"><img width="49%" alt="CanvasSync — Draw on a shared whiteboard in real time and undo your own strokes. React, TypeScript, Socket.IO" src="./profile/cards/project-0-light.svg"></picture></a> <a href="https://github.com/utkarshverma-ai/ZenTask_Manager"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><img width="49%" alt="ZenTask — Assign tasks, submit work and review it with role-based access. TypeScript, Supabase, PostgreSQL" src="./profile/cards/project-1-light.svg"></picture></a></p>
 
----
+<p align="center"><a href="https://github.com/utkarshverma-ai/Utkarsh_Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><img width="49%" alt="Portfolio — Explore my projects through 3D scenes and scroll-driven animation. React, Three.js, GSAP" src="./profile/cards/project-2-light.svg"></picture></a> <a href="https://github.com/utkarshverma-ai/AI_ChatBot"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><img width="49%" alt="AI ChatBot — Chat with Gemini through an Express backend that limits request rates. React, Express, Gemini" src="./profile/cards/project-3-light.svg"></picture></a></p>
 
-## 👋 About Me
+<p align="center"><strong>Live demos:</strong> <a href="https://canvasync-livid.vercel.app/">CanvasSync</a> · <a href="https://zen-task-manager.vercel.app/">ZenTask</a> · <a href="https://utkarshportfolio-three.vercel.app/">Portfolio</a></p>
 
-I’m **Utkarsh Verma**, a final-year **B.Tech CSE** student and **Full-Stack Developer** focused on turning product ideas into clean, usable software.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img width="100%" alt="Tools: React, Next.js, TypeScript, JavaScript, Node.js, Express, Tailwind, Vite, PostgreSQL, Supabase, MongoDB, Socket.IO, Java, Git, Figma, Vercel" src="./profile/cards/stack-light.svg"></picture></p>
 
-- 💼 **Product Engineering Intern — Frontend**
-- 🚀 Build responsive product interfaces with **React, Next.js, TypeScript, Tailwind CSS, and REST APIs**
-- 🧩 Work on data-heavy UI, dashboards, tables, filters, charts, drawers, and real-time experiences
-- 🧠 Practice **DSA in Java** and have solved **100+ LeetCode problems**
-- ☁️ Growing deeper in **backend engineering, AWS, and scalable system design**
-- 🎯 Open to **Software Engineer, Full-Stack, and Frontend** opportunities
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img width="49%" alt="Sample data. Commits: 248, PRs: 32, Issues: 15, Stars: 48, Repos: 16" src="./profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img width="49%" alt="Sample data. Public code by bytes: TypeScript 49%, JavaScript 31%, CSS 11%, HTML 6%, Java 3%" src="./profile/cards/languages-light.svg"></picture></p>
 
-> I like products that feel simple on the surface and are thoughtfully engineered underneath.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img width="100%" alt="Sample data. Last 365 days. 1174 contributions. Current streak: 5 days. Longest streak: 12 days." src="./profile/cards/streak-light.svg"></picture></p>
 
----
+<p align="center"><a href="https://utkarshportfolio-three.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-0-dark.svg"><img width="23%" alt="Portfolio" src="./profile/cards/link-0-light.svg"></picture></a> <a href="https://www.linkedin.com/in/utkarsh-verma-ooo1"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg"><img width="23%" alt="LinkedIn" src="./profile/cards/link-1-light.svg"></picture></a> <a href="mailto:codexutkarsh@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg"><img width="23%" alt="Email" src="./profile/cards/link-2-light.svg"></picture></a> <a href="https://x.com/utkrshvrmx"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><img width="23%" alt="X" src="./profile/cards/link-3-light.svg"></picture></a></p>
 
-## 💼 Experience
-
-### Product Engineering Intern — Frontend
-**Production UI · Product flows · API integration · Quality**
-
-- Convert product and Figma requirements into polished, responsive interfaces
-- Build with **Next.js, React, TypeScript, and Tailwind CSS**
-- Integrate typed REST APIs and data-heavy UI such as tables, filters, charts, and drawers
-- Focus on component reuse, accessibility, responsive behavior, testing, and clean implementation
-
----
-
-## 🚀 Selected Work
-
-### 🎨 CanvasSync — Real-Time Collaborative Whiteboard
-A full-stack whiteboard where multiple users can join shared rooms and draw together in real time.
-
-**What it demonstrates:** WebSockets, event-driven architecture, synchronized room state, collaborator presence, undo ownership, reconnect handling, and export.
-
-`React` `TypeScript` `Node.js` `Express` `Socket.IO` `HTML5 Canvas`
-
-[Repository](https://github.com/utkarshverma-ai/CanvasSync_collaborative-whiteboard-mern) · [Live Demo](https://canvasync-livid.vercel.app/)
-
-### ✅ ZenTask Manager — Project & Task Management Platform
-A role-based team workspace with authentication, project/task workflows, assignments, priorities, due dates, metrics, and realtime refresh.
-
-**What it demonstrates:** Supabase Auth, PostgreSQL RLS, CRUD flows, authorization, realtime data, dashboard UX, and responsive application design.
-
-`React` `TypeScript` `Vite` `Supabase` `PostgreSQL` `RLS`
-
-[Repository](https://github.com/utkarshverma-ai/ZenTask_Manager) · [Live Demo](https://zen-task-manager.vercel.app/)
-
-### 🌐 Personal Portfolio — Interactive Developer Experience
-A motion-rich portfolio built to present work through modern animation and 3D web techniques.
-
-`React` `TypeScript` `GSAP` `Three.js` `WebGL`
-
-[Repository](https://github.com/utkarshverma-ai/Utkarsh_Portfolio) · [Portfolio](https://utkarshportfolio-three.vercel.app/)
-
----
-
-## 🛠️ Tech I Work With
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,react,nextjs,nodejs,express,tailwind,vite,postgres,mongodb,supabase,aws,vercel,git,github,figma,postman&perline=9" alt="Tech stack" />
-</p>
-
----
-
-## 🧠 Engineering Interests
-
-`Real-time collaboration` · `Frontend architecture` · `Full-stack SaaS` · `REST APIs` · `Authentication & authorization` · `AI interfaces` · `Cloud fundamentals` · `System design`
-
----
-
-## 🐍 Contribution Trail
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkarshverma-ai/utkarshverma-ai/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/utkarshverma-ai/utkarshverma-ai/output/github-snake.svg" />
-    <img alt="Utkarsh Verma contribution snake" src="https://raw.githubusercontent.com/utkarshverma-ai/utkarshverma-ai/output/github-snake.svg" />
-  </picture>
-</p>
-
----
-
-## 🤝 Let’s Build Something Useful
-
-I’m interested in engineering teams where I can contribute, learn fast, and ship real product work.
-
-<p align="center">
-  <a href="https://utkarshportfolio-three.vercel.app/"><img src="https://img.shields.io/badge/Explore_Portfolio-0F5C5E?style=for-the-badge&logo=vercel&logoColor=F8F5EF" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/utkarsh-verma-ooo1"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-52706C?style=for-the-badge&logo=linkedin&logoColor=F8F5EF" alt="LinkedIn" /></a>
-  <a href="mailto:codexutkarsh@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-C76B4F?style=for-the-badge&logo=gmail&logoColor=F8F5EF" alt="Email" /></a>
-</p>
-
-<p align="center">
-  <strong>Build useful things · learn the hard parts · keep shipping.</strong>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><img width="100%" alt="git push origin main — Everything up-to-date" src="./profile/cards/footer-light.svg"></picture></p>
