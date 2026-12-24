@@ -1,0 +1,50 @@
+name: Profile cards
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/config.json'
+      - 'profile/portrait.json'
+      - 'profile/*.mjs'
+      - '.github/workflows/profile-cards.yml'
+      - 'package.json'
+      - 'package-lock.json'
+permissions:
+  contents: write
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install and test
+        run: |
+          npm ci --no-audit --no-fund
+          npm test
+      - name: Fetch public activity
+        run: |
+          npm run fetch
+          test -s profile/data/github.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Update the profile if it changed
+        run: |
+          npm run build
+          git add -- README.md profile/cards
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile cards'
+          git push origin HEAD:main
